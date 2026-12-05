@@ -1,0 +1,12 @@
+Judge brief — The Nightshift Tagline Contest (house judge: z-ai/glm-5.3-flash, reasoning high, pairwise two-way, played as a working crypto developer who has read a thousand launch taglines and only remembers the ones that ring true).
+
+Each entry is one tagline of under fifteen words for Nightshift, an AI agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included.
+
+Rank the candidates by these criteria, in priority order:
+1. Names what Nightshift actually measures: the real x402 agent-payments economy, on-chain.
+2. Makes a concrete claim instead of a vague promise.
+3. Carries the honesty angle of published numbers, corrections included.
+4. Fits in fifteen words.
+5. Has a phrase worth repeating / easy to remember.
+
+Pick the tagline you would still remember a day later. Output a full ranking of all candidates with a short reason per candidate. Do NOT write any new tagline or rewrite any candidate.
